@@ -19,10 +19,11 @@ Astro genera el sitio estático en la carpeta `dist/`.
 
 ## Publicar en GitHub Pages
 
-El workflow de `.github/workflows/deploy.yml` compila el sitio y publica `dist/`
-cuando se actualiza la rama `master`.
+El workflow de `../.github/workflows/deploy.yml` compila el sitio y publica
+`dist/` cuando se actualiza la rama `master`. El análisis PDF está en
+`../docs/analisis-semana8.pdf`.
 
 En GitHub, abre **Settings → Pages** y selecciona **GitHub Actions** en
 **Build and deployment → Source**. El sitio estará disponible en:
 
-<https://cajamarcatania528-spec.github.io/tienda-astro/>
+<https://cajamarcatania528-spec.github.io/tiendaastro/>
